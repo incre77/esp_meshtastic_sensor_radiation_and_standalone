@@ -1,6 +1,21 @@
 # esp_meshtastic_sensor_radiation_and_standalone
 Esp32 meshtastic sensor radiation and standalone
 
+Texto escrito por el autor:
+---------------------------
+Este proyecto utiliza un contando geiger que encontre barato en aliexpress en un sensor meshtastic o un detector con pantalla en funcion de la posicion de un interruptor.
+
+En sensor modo sensor lo que hace es emular un dispositivo geiger que esta soportado de meshtastic desde el principio.
+<img width="860" height="449" alt="Captura desde 2026-12-08 15-29-49" src="https://github.com/user-attachments/assets/9ec557a5-f47b-4e8b-a779-3eeafbbdee44" />
+
+He añadidio una exportacion del proyecto easyeda asi como loso archivos gerbers por si quiere hacer la suya.
+<img width="1055" height="587" alt="Captura desde 2026-12-08 14-10-21" src="https://github.com/user-attachments/assets/f5a8f81d-d16b-4084-9b22-4902bcca73b6" />
+<img width="920" height="799" alt="Captura desde 2026-12-08 14-11-47" src="https://github.com/user-attachments/assets/b96c4405-1441-4db1-aa0f-aff401a8415b" />
+<img width="1039" height="779" alt="Captura desde 2026-12-08 14-11-05" src="https://github.com/user-attachments/assets/06f35540-0659-4b58-a87b-d9b8e904de6b" />
+<img width="920" height="799" alt="Captura desde 2026-12-08 14-11-19" src="https://github.com/user-attachments/assets/b94c89e0-f02d-47aa-9192-018e6e097594" />
+
+Texto generado por la IA a partir del codigo INO:
+-------------------------------------------------
 # Geiger Counter – ESP32
 
 Sistema de monitorización de radiación basado en ESP32, diseñado para medir pulsos procedentes de un detector Geiger y proporcionar lecturas de radiación en µSv/h.
