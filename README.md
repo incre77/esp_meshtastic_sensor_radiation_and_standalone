@@ -1,2 +1,2 @@
 # esp_meshtastic_sensor_radiation_and_standalone
-Esp32 meshtastic sensor radiation and stantadole
+Esp32 meshtastic sensor radiation and standalone
