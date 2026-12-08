@@ -1,3 +1,5 @@
+<img width="640" height="361" alt="image" src="https://github.com/user-attachments/assets/463ecfa1-f7f5-44f3-bedf-069f63d54108" />
+
 # esp_meshtastic_sensor_radiation_and_standalone
 Esp32 meshtastic sensor radiation and standalone
 
